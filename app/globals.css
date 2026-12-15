@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+  --color-ivory: #f9f7f2;
+  --color-beige: #f1ede4;
+  --color-forest: #143326;
+  --color-forest-deep: #0d2219;
+  --color-bronze: #9a7542;
+  --color-bronze-light: #c49e66;
+  --color-ink: #1a211d;
+  --color-muted: #546059;
+  --color-hairline: #dfd9cd;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #f9f7f2;
+    color: #1a211d;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f9f7f2;
+    color: #1a211d;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #143326;
+    color: #f9f7f2;
+  }
+}
